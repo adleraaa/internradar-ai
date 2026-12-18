@@ -11,7 +11,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-19",
     "age_days": 0,
     "tech_keywords": [
@@ -40,7 +40,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "acceldata-field-engineering-co-op-fall-2026-2026-09-05",
@@ -54,7 +54,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-05",
     "age_days": 0,
     "tech_keywords": [],
@@ -80,7 +80,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "acceldata-software-engineering-co-op-summer-2026-2026-07-17",
@@ -94,7 +94,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-17",
     "age_days": 0,
     "tech_keywords": [],
@@ -120,7 +120,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "acron-aviation-software-engineer-intern-summer-2026-2026-09-19",
@@ -134,7 +134,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-19",
     "age_days": 0,
     "tech_keywords": [],
@@ -158,7 +158,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "affirm-software-engineer-intern-summer-2027-summer-2027-2026-11-01",
@@ -172,7 +172,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-01",
     "age_days": 0,
     "tech_keywords": [
@@ -200,7 +200,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-01",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "affirm-it-engineer-intern-early-careers-summer-2027-2026-11-09",
@@ -214,7 +214,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-09",
     "age_days": 0,
     "tech_keywords": [
@@ -248,49 +248,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-09",
-    "date_updated": "2026-12-17"
-  },
-  {
-    "id": "affirm-software-engineer-intern-machine-learning-summer-2027-2026-12-03",
-    "company": "Affirm",
-    "role": "Software Engineer Intern - Machine Learning",
-    "category": "AI/ML",
-    "location": "SF",
-    "location_type": "Onsite",
-    "internship_term": "Summer 2027",
-    "application_url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
-    "source_type": "Greenhouse",
-    "status": "Open",
-    "last_verified_date": "2026-12-17",
-    "discovered_date": "2026-12-03",
-    "age_days": 0,
-    "tech_keywords": [
-      "Go"
-    ],
-    "ai_relevance": "High",
-    "full_stack_relevance": "Unclear",
-    "student_level": "Undergraduate",
-    "freshman_sophomore_friendly": "Unclear",
-    "requires_us_citizenship": "Unclear",
-    "sponsorship_note": "Not explicitly stated on the official posting.",
-    "work_authorization_note": "Not explicitly stated on the official posting.",
-    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-03; title 'Software Engineer Intern - Machine Learning' detected; apply flow detected; location 'SF'.",
-    "fit_summary": "AI/ML internship at Affirm; auto-discovered and checked against the official posting.",
-    "risk_flags": [
-      "Auto-promoted (verification-gated)",
-      "Citizenship unclear",
-      "Sponsorship unclear",
-      "Compensation unclear"
-    ],
-    "compensation_min": null,
-    "compensation_max": null,
-    "compensation_currency": "Unclear",
-    "compensation_period": "Unclear",
-    "compensation_note": "Unclear",
-    "compensation_evidence": "No compensation information found on the official application page.",
-    "date_added": "2026-12-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "afterquery-software-engineer-intern-summer-2026-2026-08-17",
@@ -304,7 +262,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-17",
     "age_days": 0,
     "tech_keywords": [
@@ -333,7 +291,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "aidash-software-engineer-intern-backend-n-a-2026-12-17",
@@ -347,7 +305,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-17",
     "age_days": 0,
     "tech_keywords": [
@@ -379,7 +337,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "amperesand-software-engineer-intern-winter-2026-2026-10-20",
@@ -393,7 +351,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-20",
     "age_days": 0,
     "tech_keywords": [
@@ -424,7 +382,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anduril-software-engineer-intern-summer-2027-2026-06-24",
@@ -438,7 +396,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-24",
     "age_days": 0,
     "tech_keywords": [
@@ -470,7 +428,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anduril-electrical-engineer-intern-summer-2027-2026-09-29",
@@ -484,7 +442,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-29",
     "age_days": 0,
     "tech_keywords": [
@@ -514,7 +472,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anduril-software-engineer-co-op-winter-2027-2026-10-15",
@@ -528,7 +486,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-15",
     "age_days": 0,
     "tech_keywords": [
@@ -560,7 +518,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-15",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anduril-electrical-engineer-co-op-winter-2027-2026-10-15",
@@ -574,7 +532,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-15",
     "age_days": 0,
     "tech_keywords": [
@@ -604,7 +562,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-15",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anduril-business-operations-engineer-co-op-winter-2027-2026-11-24",
@@ -618,7 +576,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-24",
     "age_days": 0,
     "tech_keywords": [
@@ -649,7 +607,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anduril-business-operations-engineer-intern-summer-2027-2026-11-24",
@@ -663,7 +621,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-24",
     "age_days": 0,
     "tech_keywords": [
@@ -694,7 +652,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "anthelion-capital-quant-developer-quant-research-intern-fall-2026-2026-08-28",
@@ -708,7 +666,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-28",
     "age_days": 0,
     "tech_keywords": [
@@ -737,7 +695,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "appian-software-engineer-intern-summer-2026-2026-07-30",
@@ -751,7 +709,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-30",
     "age_days": 0,
     "tech_keywords": [],
@@ -776,7 +734,7 @@
     "compensation_note": "$50.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $50.00/hr.",
     "date_added": "2026-07-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "argmax-on-device-ai-frameworks-engineer-intern-fall-2026-2026-07-17",
@@ -790,7 +748,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-17",
     "age_days": 0,
     "tech_keywords": [
@@ -822,7 +780,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astera-labs-system-validation-engineer-intern-n-a-2026-11-02",
@@ -836,7 +794,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-02",
     "age_days": 0,
     "tech_keywords": [
@@ -863,7 +821,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astera-labs-packaging-automation-data-engineering-intern-spring-2027-2026-11-04",
@@ -877,7 +835,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-04",
     "age_days": 0,
     "tech_keywords": [
@@ -904,7 +862,7 @@
     "compensation_note": "$35 - $55/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $35-$55/hr.",
     "date_added": "2026-11-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astera-labs-platform-solutions-product-management-intern-n-a-2026-11-04",
@@ -918,7 +876,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-04",
     "age_days": 0,
     "tech_keywords": [],
@@ -941,7 +899,7 @@
     "compensation_note": "$35 - $55/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $35-$55/hr.",
     "date_added": "2026-11-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astranis-flight-software-intern-winter-2027-2026-10-23",
@@ -955,7 +913,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-23",
     "age_days": 0,
     "tech_keywords": [
@@ -980,7 +938,7 @@
     "compensation_note": "$29.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $29.00/hr.",
     "date_added": "2026-10-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astranis-flight-software-intern-summer-2027-summer-2027-2026-10-23",
@@ -994,7 +952,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-23",
     "age_days": 0,
     "tech_keywords": [
@@ -1019,7 +977,7 @@
     "compensation_note": "$29.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $29.00/hr.",
     "date_added": "2026-10-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astranis-backend-software-engineer-intern-summer-2027-summer-2027-2026-10-23",
@@ -1033,7 +991,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-23",
     "age_days": 0,
     "tech_keywords": [
@@ -1059,7 +1017,7 @@
     "compensation_note": "$29.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $29.00/hr.",
     "date_added": "2026-10-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astranis-software-engineer-enterprise-systems-intern-summer-2027-summer-2027-2026-10-23",
@@ -1073,7 +1031,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-23",
     "age_days": 0,
     "tech_keywords": [
@@ -1099,7 +1057,7 @@
     "compensation_note": "$29.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $29.00/hr.",
     "date_added": "2026-10-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astranis-software-developer-network-software-intern-winter-2027-2026-10-26",
@@ -1113,7 +1071,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-26",
     "age_days": 0,
     "tech_keywords": [
@@ -1139,7 +1097,7 @@
     "compensation_note": "$29.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $29.00/hr.",
     "date_added": "2026-10-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "astranis-electrical-engineer-intern-summer-2027-2026-11-01",
@@ -1153,7 +1111,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-01",
     "age_days": 0,
     "tech_keywords": [
@@ -1178,7 +1136,7 @@
     "compensation_note": "$29.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $29.00/hr.",
     "date_added": "2026-11-01",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "atoms-robotics-software-engineer-intern-fall-2026-2026-09-14",
@@ -1192,7 +1150,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-14",
     "age_days": 0,
     "tech_keywords": [
@@ -1223,7 +1181,7 @@
     "compensation_note": "$25.00 - $35.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00-$35.00/hr.",
     "date_added": "2026-09-14",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "auctor-software-engineering-intern-summer-2026-2026-08-04",
@@ -1237,7 +1195,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-04",
     "age_days": 0,
     "tech_keywords": [
@@ -1266,7 +1224,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "baidu-usa-forward-deployed-engineer-intern-winter-2026-2026-10-09",
@@ -1280,7 +1238,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-09",
     "age_days": 0,
     "tech_keywords": [
@@ -1311,7 +1269,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "belvedere-trading-software-engineer-intern-summer-2027-summer-2027-2026-08-08",
@@ -1325,7 +1283,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-08",
     "age_days": 0,
     "tech_keywords": [],
@@ -1351,7 +1309,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "braze-software-engineer-intern-summer-2026-2026-11-20",
@@ -1365,7 +1323,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-20",
     "age_days": 0,
     "tech_keywords": [],
@@ -1388,7 +1346,7 @@
     "compensation_note": "$60/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $60/hr.",
     "date_added": "2026-11-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "c3-ai-data-scientist-intern-summer-2027-2026-12-16",
@@ -1402,7 +1360,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-16",
     "age_days": 0,
     "tech_keywords": [
@@ -1433,7 +1391,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "c3-ai-software-engineer-intern-summer-2027-2026-12-16",
@@ -1447,7 +1405,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-16",
     "age_days": 0,
     "tech_keywords": [
@@ -1477,7 +1435,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-software-engineer-intern-summer-2027-2026-11-07",
@@ -1491,7 +1449,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-07",
     "age_days": 0,
     "tech_keywords": [],
@@ -1518,7 +1476,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-electronics-systems-engineering-intern-summer-2027-2026-11-07",
@@ -1532,7 +1490,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-07",
     "age_days": 0,
     "tech_keywords": [],
@@ -1559,7 +1517,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-electronics-engineering-intern-summer-2027-2026-11-07",
@@ -1573,7 +1531,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-07",
     "age_days": 0,
     "tech_keywords": [],
@@ -1600,7 +1558,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-cloud-software-engineer-intern-summer-2027-2026-11-07",
@@ -1614,7 +1572,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-07",
     "age_days": 0,
     "tech_keywords": [],
@@ -1641,7 +1599,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-software-engineering-intern-healthcare-summer-2027-2026-11-07",
@@ -1655,7 +1613,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-07",
     "age_days": 0,
     "tech_keywords": [],
@@ -1682,7 +1640,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-electronics-engineering-intern-summer-2027-2026-11-10",
@@ -1696,7 +1654,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-10",
     "age_days": 0,
     "tech_keywords": [],
@@ -1723,7 +1681,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cambridge-consultants-ai-engineer-intern-summer-2027-2026-11-11",
@@ -1737,7 +1695,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-11",
     "age_days": 0,
     "tech_keywords": [],
@@ -1764,7 +1722,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cesiumastro-test-engineer-intern-spring-2027-2026-09-05",
@@ -1778,7 +1736,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-05",
     "age_days": 0,
     "tech_keywords": [],
@@ -1803,7 +1761,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "chicago-trading-company-software-engineer-intern-summer-2027-2026-08-28",
@@ -1817,7 +1775,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-28",
     "age_days": 0,
     "tech_keywords": [
@@ -1847,7 +1805,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "chicago-trading-company-software-engineering-intern-summer-2027-2026-08-23",
@@ -1861,7 +1819,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-23",
     "age_days": 0,
     "tech_keywords": [
@@ -1891,7 +1849,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cloudflare-software-engineer-intern-winter-2027-2026-10-27",
@@ -1905,7 +1863,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-27",
     "age_days": 0,
     "tech_keywords": [
@@ -1938,7 +1896,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cloudflare-software-engineer-intern-winter-2027-2026-11-05",
@@ -1952,7 +1910,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-05",
     "age_days": 0,
     "tech_keywords": [
@@ -1985,7 +1943,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "compeer-financial-engineering-intern-summer-2027-2026-09-23",
@@ -1999,7 +1957,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-23",
     "age_days": 0,
     "tech_keywords": [],
@@ -2025,7 +1983,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "compeer-financial-engineering-intern-summer-2027-2026-09-26",
@@ -2039,7 +1997,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -2065,7 +2023,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "composio-fullstack-engineer-intern-product-team-fall-2026-2026-09-08",
@@ -2079,7 +2037,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-08",
     "age_days": 0,
     "tech_keywords": [
@@ -2108,7 +2066,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "constellation-space-graduate-researcher-intern-machine-learning-fall-2026-2026-08-20",
@@ -2122,7 +2080,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-20",
     "age_days": 0,
     "tech_keywords": [
@@ -2151,7 +2109,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "courier-health-software-engineer-intern-summer-2027-2026-11-05",
@@ -2165,7 +2123,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-05",
     "age_days": 0,
     "tech_keywords": [
@@ -2195,7 +2153,7 @@
     "compensation_note": "$45/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $45/hr.",
     "date_added": "2026-11-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "creatify-lab-software-engineer-intern-summer-2026-2026-08-05",
@@ -2209,7 +2167,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-05",
     "age_days": 0,
     "tech_keywords": [
@@ -2238,7 +2196,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "crest-industries-developer-intern-winter-2026-2026-09-13",
@@ -2252,7 +2210,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-13",
     "age_days": 0,
     "tech_keywords": [],
@@ -2279,7 +2237,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-13",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "cresta-forward-deployed-engineering-intern-ai-agent-summer-2026-2026-06-11",
@@ -2293,7 +2251,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-11",
     "age_days": 0,
     "tech_keywords": [
@@ -2321,7 +2279,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "crystal-dynamics-gameplay-engineer-intern-spring-2027-2026-12-10",
@@ -2335,7 +2293,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-10",
     "age_days": 0,
     "tech_keywords": [
@@ -2364,7 +2322,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "ctgt-software-engineer-intern-summer-2027-2026-08-18",
@@ -2378,7 +2336,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-18",
     "age_days": 0,
     "tech_keywords": [
@@ -2407,7 +2365,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-18",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "datacor-data-science-intern-summer-2027-program-summer-2027-2026-10-30",
@@ -2421,7 +2379,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-30",
     "age_days": 0,
     "tech_keywords": [
@@ -2452,7 +2410,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "doordash-software-engineer-intern-summer-2027-summer-2027-2026-10-13",
@@ -2466,7 +2424,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-13",
     "age_days": 0,
     "tech_keywords": [
@@ -2499,7 +2457,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-13",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "doordash-software-engineer-intern-summer-2027-2026-10-13",
@@ -2513,7 +2471,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-13",
     "age_days": 0,
     "tech_keywords": [
@@ -2546,7 +2504,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-13",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "doordash-machine-learning-engineer-intern-masters-summer-2027-2026-10-26",
@@ -2560,7 +2518,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-26",
     "age_days": 0,
     "tech_keywords": [
@@ -2594,7 +2552,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "doordash-machine-learning-intern-phd-summer-2027-2026-10-27",
@@ -2608,7 +2566,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-27",
     "age_days": 0,
     "tech_keywords": [
@@ -2642,7 +2600,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "doordash-software-engineer-intern-summer-2027-2026-11-08",
@@ -2656,7 +2614,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-08",
     "age_days": 0,
     "tech_keywords": [
@@ -2689,7 +2647,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "drivetrain-engineering-intern-gen-ai-for-fp-a-platform-summer-2026-2026-06-26",
@@ -2703,7 +2661,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -2730,7 +2688,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "droyd-robotics-machine-learning-intern-fall-2026-2026-08-18",
@@ -2744,7 +2702,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-18",
     "age_days": 0,
     "tech_keywords": [
@@ -2773,7 +2731,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-18",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "droyd-robotics-software-engineer-intern-fall-2026-2026-08-18",
@@ -2787,7 +2745,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-18",
     "age_days": 0,
     "tech_keywords": [
@@ -2816,7 +2774,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-18",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "drw-software-developer-intern-summer-2026-2026-07-17",
@@ -2830,7 +2788,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-17",
     "age_days": 0,
     "tech_keywords": [
@@ -2861,7 +2819,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "drw-holdings-software-developer-intern-industrial-placement-winter-2025-2026-06-07",
@@ -2875,7 +2833,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-07",
     "age_days": 0,
     "tech_keywords": [
@@ -2904,7 +2862,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "dv-trading-software-engineer-intern-summer-2027-2026-09-09",
@@ -2918,7 +2876,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-09",
     "age_days": 0,
     "tech_keywords": [
@@ -2946,7 +2904,7 @@
     "compensation_note": "$50.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $50.00/hr.",
     "date_added": "2026-09-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "dv-trading-software-engineer-intern-dv-commodities-summer-2027-2026-09-09",
@@ -2960,7 +2918,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-09",
     "age_days": 0,
     "tech_keywords": [
@@ -2989,7 +2947,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "dv-trading-ai-engineer-intern-summer-2027-2026-10-07",
@@ -3003,7 +2961,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-07",
     "age_days": 0,
     "tech_keywords": [
@@ -3033,7 +2991,7 @@
     "compensation_note": "$40.00 - $50.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $40.00-$50.00/hr.",
     "date_added": "2026-10-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "dv-trading-software-developer-intern-summer-2027-2026-10-09",
@@ -3047,7 +3005,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-09",
     "age_days": 0,
     "tech_keywords": [
@@ -3076,7 +3034,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "dymon-asia-capital-quantitative-engineering-data-internship-systematic-futures-summer-2027-2026-12-06",
@@ -3090,7 +3048,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-06",
     "age_days": 0,
     "tech_keywords": [
@@ -3121,7 +3079,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "dynamic-catholic-software-developer-intern-commerce-cloud-summer-2026-2026-09-03",
@@ -3135,7 +3093,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -3162,7 +3120,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "ekimetrics-6-months-internship-in-strategy-data-science-new-york-summer-2026-2026-06-29",
@@ -3176,7 +3134,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-29",
     "age_days": 0,
     "tech_keywords": [
@@ -3203,7 +3161,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "espa-ai-software-engineer-intern-summer-2026-2026-08-17",
@@ -3217,7 +3175,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-17",
     "age_days": 0,
     "tech_keywords": [
@@ -3246,7 +3204,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "etched-performance-tools-intern-fall-2026-2026-09-06",
@@ -3260,7 +3218,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-06",
     "age_days": 0,
     "tech_keywords": [
@@ -3289,7 +3247,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "etched-electrical-platform-intern-fall-2026-2026-08-05",
@@ -3303,7 +3261,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-05",
     "age_days": 0,
     "tech_keywords": [
@@ -3332,7 +3290,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "eulerity-backend-developer-intern-summer-2027-2026-09-28",
@@ -3346,7 +3304,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-28",
     "age_days": 0,
     "tech_keywords": [
@@ -3374,7 +3332,7 @@
     "compensation_note": "$18 - $20/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $18-$20/hr.",
     "date_added": "2026-09-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "exa-labs-software-engineer-intern-summer-2026-2026-08-14",
@@ -3388,7 +3346,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-14",
     "age_days": 0,
     "tech_keywords": [
@@ -3417,7 +3375,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-14",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "figma-software-engineer-intern-multiple-teams-summer-2027-2026-10-11",
@@ -3431,7 +3389,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-11",
     "age_days": 0,
     "tech_keywords": [
@@ -3463,7 +3421,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "figma-software-engineer-intern-summer-2027-2026-10-11",
@@ -3477,7 +3435,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-11",
     "age_days": 0,
     "tech_keywords": [
@@ -3508,7 +3466,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-10-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "figure-middleware-software-intern-winter-2027-2026-11-06",
@@ -3522,7 +3480,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-06",
     "age_days": 0,
     "tech_keywords": [
@@ -3550,7 +3508,7 @@
     "compensation_note": "$40.00 - $45.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $40.00-$45.00/hr.",
     "date_added": "2026-11-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "five-rings-capital-software-developer-intern-software-developer-summer-2027-2026-07-18",
@@ -3564,7 +3522,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-18",
     "age_days": 0,
     "tech_keywords": [
@@ -3594,7 +3552,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-18",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "five-rings-capital-trading-operations-engineer-intern-summer-2027-2026-10-14",
@@ -3608,7 +3566,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-14",
     "age_days": 0,
     "tech_keywords": [
@@ -3637,7 +3595,46 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-14",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
+  },
+  {
+    "id": "flagship-pioneering-machine-learning-intern-n-a-2026-12-18",
+    "company": "Flagship Pioneering",
+    "role": "Machine Learning Intern",
+    "category": "AI/ML",
+    "location": "Cambridge, MA",
+    "location_type": "Onsite",
+    "internship_term": "N/A",
+    "application_url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002",
+    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+    "source_type": "Greenhouse",
+    "status": "Open",
+    "last_verified_date": "2026-12-18",
+    "discovered_date": "2026-12-18",
+    "age_days": 0,
+    "tech_keywords": [],
+    "ai_relevance": "High",
+    "full_stack_relevance": "Unclear",
+    "student_level": "Undergraduate",
+    "freshman_sophomore_friendly": "Unclear",
+    "requires_us_citizenship": "Unclear",
+    "sponsorship_note": "Not explicitly stated on the official posting.",
+    "work_authorization_note": "Not explicitly stated on the official posting.",
+    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-18; title 'Machine Learning Intern' detected; apply flow detected; location 'Cambridge, MA'.",
+    "fit_summary": "AI/ML internship at Flagship Pioneering; auto-discovered and checked against the official posting.",
+    "risk_flags": [
+      "Auto-promoted (verification-gated)",
+      "Citizenship unclear",
+      "Sponsorship unclear"
+    ],
+    "compensation_min": 7000,
+    "compensation_max": 9000,
+    "compensation_currency": "USD",
+    "compensation_period": "Month",
+    "compensation_note": "$7,000 - $9,000/month",
+    "compensation_evidence": "Official Greenhouse page explicitly lists pay of $7,000-$9,000/month.",
+    "date_added": "2026-12-18",
+    "date_updated": "2026-12-18"
   },
   {
     "id": "forus-engineer-intern-fall-2026-2026-08-30",
@@ -3651,7 +3648,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-30",
     "age_days": 0,
     "tech_keywords": [
@@ -3680,7 +3677,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "found-energy-data-engineer-co-op-n-a-2026-11-02",
@@ -3694,7 +3691,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-02",
     "age_days": 0,
     "tech_keywords": [
@@ -3725,7 +3722,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "freeform-software-engineer-intern-summer-2027-summer-2027-2026-09-10",
@@ -3739,7 +3736,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-10",
     "age_days": 0,
     "tech_keywords": [
@@ -3765,7 +3762,7 @@
     "compensation_note": "$34/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $34/hr.",
     "date_added": "2026-09-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "garda-capital-partners-software-engineer-intern-c-summer-2027-2026-12-16",
@@ -3779,7 +3776,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-16",
     "age_days": 0,
     "tech_keywords": [
@@ -3812,7 +3809,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "genscript-ai-intern-enterprise-agent-development-winter-2026-2026-10-29",
@@ -3826,7 +3823,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-29",
     "age_days": 0,
     "tech_keywords": [
@@ -3855,7 +3852,7 @@
     "compensation_note": "$30 - $40/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $30-$40/hr.",
     "date_added": "2026-10-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "georgian-partners-growth-ai-ml-engineer-intern-fall-2027-2026-08-25",
@@ -3869,7 +3866,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-25",
     "age_days": 0,
     "tech_keywords": [
@@ -3898,7 +3895,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-25",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "ginkgo-bioworks-software-intern-autonomous-lab-winter-2026-2026-06-11",
@@ -3912,7 +3909,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-11",
     "age_days": 0,
     "tech_keywords": [
@@ -3941,7 +3938,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "glencore-industrial-placement-programme-intern-commercial-engineering-summer-2027-2026-12-11",
@@ -3955,7 +3952,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-11",
     "age_days": 0,
     "tech_keywords": [
@@ -3983,7 +3980,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "gritt-robotics-inc-robot-learning-engineer-intern-fall-2026-2026-08-25",
@@ -3997,7 +3994,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-25",
     "age_days": 0,
     "tech_keywords": [
@@ -4026,7 +4023,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-25",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "haize-labs-software-engineer-intern-summer-2026-2026-09-17",
@@ -4040,7 +4037,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-17",
     "age_days": 0,
     "tech_keywords": [],
@@ -4065,7 +4062,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "heliux-software-engineer-intern-summer-2027-2026-08-31",
@@ -4079,7 +4076,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-31",
     "age_days": 0,
     "tech_keywords": [
@@ -4108,7 +4105,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-31",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "heliux-software-engineer-intern-spring-2027-2026-08-30",
@@ -4122,7 +4119,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-30",
     "age_days": 0,
     "tech_keywords": [
@@ -4151,7 +4148,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hermeus-software-engineer-intern-command-control-spring-2027-2026-09-03",
@@ -4165,7 +4162,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-03",
     "age_days": 0,
     "tech_keywords": [
@@ -4195,7 +4192,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hermeus-software-engineer-intern-hardware-in-the-loop-spring-2027-2026-09-02",
@@ -4209,7 +4206,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-02",
     "age_days": 0,
     "tech_keywords": [],
@@ -4234,7 +4231,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hermeus-software-engineer-intern-modeling-simulation-multiple-teams-spring-2027-2026-09-02",
@@ -4248,7 +4245,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-02",
     "age_days": 0,
     "tech_keywords": [],
@@ -4273,7 +4270,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hive-financial-systems-software-engineer-intern-summer-2027-2026-12-04",
@@ -4287,7 +4284,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-04",
     "age_days": 0,
     "tech_keywords": [
@@ -4321,7 +4318,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hiverge-research-engineer-intern-summer-2026-2026-08-16",
@@ -4335,7 +4332,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-16",
     "age_days": 0,
     "tech_keywords": [
@@ -4364,7 +4361,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "horizon-trading-solutions-java-developer-intern-n-a-2026-11-22",
@@ -4378,7 +4375,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-22",
     "age_days": 0,
     "tech_keywords": [
@@ -4409,7 +4406,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "horizon-trading-solutions-java-developer-intern-n-a-2026-11-24",
@@ -4423,7 +4420,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-24",
     "age_days": 0,
     "tech_keywords": [
@@ -4456,7 +4453,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hp-iq-software-engineer-intern-product-developer-productivity-summer-2027-summer-2027-2026-09-27",
@@ -4470,7 +4467,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-27",
     "age_days": 0,
     "tech_keywords": [],
@@ -4495,7 +4492,7 @@
     "compensation_note": "$45.00 - $51.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $45.00-$51.00/hr.",
     "date_added": "2026-09-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hp-iq-software-engineer-intern-aml-platform-summer-2027-2026-09-27",
@@ -4509,7 +4506,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-27",
     "age_days": 0,
     "tech_keywords": [
@@ -4538,7 +4535,7 @@
     "compensation_note": "$45.00 - $51.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $45.00-$51.00/hr.",
     "date_added": "2026-09-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "hp-iq-product-design-engineering-intern-summer-2027-2026-12-05",
@@ -4552,7 +4549,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-05",
     "age_days": 0,
     "tech_keywords": [],
@@ -4578,7 +4575,7 @@
     "compensation_note": "$40.00 - $50.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $40.00-$50.00/hr.",
     "date_added": "2026-12-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "id-me-analytics-engineer-intern-summer-2027-2026-12-03",
@@ -4592,7 +4589,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -4618,7 +4615,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "imc-trading-machine-learning-research-intern-summer-2027-2026-07-07",
@@ -4632,7 +4629,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-07",
     "age_days": 0,
     "tech_keywords": [
@@ -4663,7 +4660,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "imc-trading-machine-learning-research-intern-summer-2027-2026-07-03",
@@ -4677,7 +4674,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-03",
     "age_days": 0,
     "tech_keywords": [
@@ -4710,7 +4707,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "imc-trading-machine-learning-engineer-intern-summer-2027-2026-10-12",
@@ -4724,7 +4721,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-12",
     "age_days": 0,
     "tech_keywords": [
@@ -4756,7 +4753,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-12",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "immuta-full-stack-engineering-intern-summer-2027-summer-2027-2026-09-14",
@@ -4770,7 +4767,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-14",
     "age_days": 0,
     "tech_keywords": [],
@@ -4797,7 +4794,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-14",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "immuta-product-engineering-intern-summer-2027-2026-09-13",
@@ -4811,7 +4808,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-13",
     "age_days": 0,
     "tech_keywords": [],
@@ -4838,52 +4835,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-13",
-    "date_updated": "2026-12-17"
-  },
-  {
-    "id": "instalily-software-engineer-1-co-op-fall-2026-2026-08-23",
-    "company": "InstaLILY",
-    "role": "Software Engineer 1 Co-op",
-    "category": "Software Engineering",
-    "location": "Toronto, ON, Canada",
-    "location_type": "Onsite",
-    "internship_term": "Fall 2026",
-    "application_url": "https://job-boards.greenhouse.io/instalilyai/jobs/4342089009",
-    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
-    "source_type": "Greenhouse",
-    "status": "Open",
-    "last_verified_date": "2026-12-17",
-    "discovered_date": "2026-08-23",
-    "age_days": 0,
-    "tech_keywords": [
-      "Python",
-      "TypeScript",
-      "AWS",
-      "GCP"
-    ],
-    "ai_relevance": "Unclear",
-    "full_stack_relevance": "Unclear",
-    "student_level": "Unclear",
-    "freshman_sophomore_friendly": "Unclear",
-    "requires_us_citizenship": "Unclear",
-    "sponsorship_note": "Not explicitly stated on the official posting.",
-    "work_authorization_note": "Not explicitly stated on the official posting.",
-    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-08-23; title 'Software Engineer 1 Co-op' detected; apply flow detected; location 'Toronto, ON, Canada'.",
-    "fit_summary": "Software Engineering internship at InstaLILY; auto-discovered and checked against the official posting.",
-    "risk_flags": [
-      "Auto-promoted (verification-gated)",
-      "Citizenship unclear",
-      "Sponsorship unclear",
-      "Student level unclear"
-    ],
-    "compensation_min": null,
-    "compensation_max": null,
-    "compensation_currency": "Unclear",
-    "compensation_period": "Stipend",
-    "compensation_note": "Stipend (amount not parsed)",
-    "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
-    "date_added": "2026-08-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "instead-software-engineer-intern-summer-2026-2026-06-22",
@@ -4897,7 +4849,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-22",
     "age_days": 0,
     "tech_keywords": [
@@ -4929,7 +4881,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "institute-of-foundation-models-ai-research-intern-summer-2026-2026-07-14",
@@ -4943,7 +4895,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-14",
     "age_days": 0,
     "tech_keywords": [],
@@ -4970,7 +4922,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-14",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "inversion-space-vehicle-software-engineer-intern-summer-2027-2026-11-20",
@@ -4984,7 +4936,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-20",
     "age_days": 0,
     "tech_keywords": [
@@ -5012,7 +4964,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "jane-street-data-engineering-intern-n-a-2026-07-18",
@@ -5026,7 +4978,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-18",
     "age_days": 0,
     "tech_keywords": [
@@ -5056,7 +5008,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-18",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "k-id-engineering-intern-program-fall-2026-2026-09-02",
@@ -5070,7 +5022,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-02",
     "age_days": 0,
     "tech_keywords": [
@@ -5099,7 +5051,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "kitware-software-developer-intern-computer-vision-winter-2026-2026-09-19",
@@ -5113,7 +5065,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-19",
     "age_days": 0,
     "tech_keywords": [
@@ -5142,7 +5094,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "kognitos-software-engineer-intern-ai-native-summer-2026-2026-08-28",
@@ -5156,7 +5108,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-28",
     "age_days": 0,
     "tech_keywords": [
@@ -5185,7 +5137,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "kos-ai-software-engineer-intern-summer-2026-2026-08-17",
@@ -5199,7 +5151,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-17",
     "age_days": 0,
     "tech_keywords": [
@@ -5228,51 +5180,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-17",
-    "date_updated": "2026-12-17"
-  },
-  {
-    "id": "lila-sciences-ai-driven-equation-discovery-co-op-n-a-2026-12-17",
-    "company": "Lila Sciences",
-    "role": "AI-Driven Equation Discovery Co-op",
-    "category": "AI/ML",
-    "location": "Cambridge, MA; SF",
-    "location_type": "Multiple",
-    "internship_term": "N/A",
-    "application_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
-    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
-    "source_type": "Greenhouse",
-    "status": "Open",
-    "last_verified_date": "2026-12-17",
-    "discovered_date": "2026-12-17",
-    "age_days": 0,
-    "tech_keywords": [
-      "Python",
-      "PyTorch"
-    ],
-    "ai_relevance": "High",
-    "full_stack_relevance": "Unclear",
-    "student_level": "Unclear",
-    "freshman_sophomore_friendly": "Unclear",
-    "requires_us_citizenship": "Unclear",
-    "sponsorship_note": "Not explicitly stated on the official posting.",
-    "work_authorization_note": "Not explicitly stated on the official posting.",
-    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-17; title 'AI-Driven Equation Discovery Co-op' detected; apply flow detected; location 'Cambridge, MA; SF'.",
-    "fit_summary": "AI/ML internship at Lila Sciences; auto-discovered and checked against the official posting.",
-    "risk_flags": [
-      "Auto-promoted (verification-gated)",
-      "Citizenship unclear",
-      "Sponsorship unclear",
-      "Student level unclear",
-      "Compensation unclear"
-    ],
-    "compensation_min": null,
-    "compensation_max": null,
-    "compensation_currency": "Unclear",
-    "compensation_period": "Unclear",
-    "compensation_note": "Unclear",
-    "compensation_evidence": "No compensation information found on the official application page.",
-    "date_added": "2026-12-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "marshall-wace-technology-intern-summer-2027-2026-07-09",
@@ -5286,7 +5194,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-09",
     "age_days": 0,
     "tech_keywords": [],
@@ -5310,7 +5218,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "marshall-wace-technology-intern-summer-2027-2026-07-08",
@@ -5324,7 +5232,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-08",
     "age_days": 0,
     "tech_keywords": [],
@@ -5351,7 +5259,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "medical-informatics-engineering-development-intern-summer-2026-2026-06-11",
@@ -5365,7 +5273,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-11",
     "age_days": 0,
     "tech_keywords": [
@@ -5395,7 +5303,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "mercor-software-engineer-intern-summer-2026-2026-09-20",
@@ -5409,7 +5317,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-20",
     "age_days": 0,
     "tech_keywords": [
@@ -5438,7 +5346,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "meridian-partners-python-software-engineer-co-op-fall-2026-2026-09-22",
@@ -5452,7 +5360,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-22",
     "age_days": 0,
     "tech_keywords": [
@@ -5480,7 +5388,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "meridian-partners-front-end-software-engineer-co-op-fall-2026-2026-09-22",
@@ -5494,7 +5402,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-22",
     "age_days": 0,
     "tech_keywords": [
@@ -5521,7 +5429,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "meridian-partners-python-software-engineer-co-op-fall-2026-2026-09-17",
@@ -5535,7 +5443,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-17",
     "age_days": 0,
     "tech_keywords": [
@@ -5563,7 +5471,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "meridian-partners-front-end-software-engineer-co-op-fall-2026-2026-09-17",
@@ -5577,7 +5485,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-17",
     "age_days": 0,
     "tech_keywords": [
@@ -5604,7 +5512,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "meridian-partners-flight-software-engineer-co-op-fall-2026-2026-09-15",
@@ -5618,7 +5526,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-15",
     "age_days": 0,
     "tech_keywords": [
@@ -5646,7 +5554,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-15",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "meridian-partners-cloud-software-engineer-co-op-fall-2026-2026-10-04",
@@ -5660,7 +5568,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-04",
     "age_days": 0,
     "tech_keywords": [
@@ -5690,7 +5598,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "mill-electrical-engineer-intern-summer-2026-2026-10-04",
@@ -5704,7 +5612,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-04",
     "age_days": 0,
     "tech_keywords": [
@@ -5732,7 +5640,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "mistral-ai-applied-scientist-research-engineer-intern-fall-2026-2026-08-22",
@@ -5746,7 +5654,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-22",
     "age_days": 0,
     "tech_keywords": [
@@ -5775,7 +5683,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "modal-machine-learning-research-intern-fall-2026-2026-08-30",
@@ -5789,7 +5697,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-30",
     "age_days": 0,
     "tech_keywords": [
@@ -5818,7 +5726,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "morph-labs-electrical-engineer-intern-winter-2026-2026-12-17",
@@ -5832,7 +5740,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-17",
     "age_days": 0,
     "tech_keywords": [
@@ -5860,7 +5768,7 @@
     "compensation_note": "$8000/month",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $8000/month.",
     "date_added": "2026-12-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "muon-space-flight-software-engineer-intern-summer-2027-2026-10-28",
@@ -5874,7 +5782,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-28",
     "age_days": 0,
     "tech_keywords": [
@@ -5900,7 +5808,7 @@
     "compensation_note": "$40/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $40/hr.",
     "date_added": "2026-10-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "muon-space-electrical-engineer-intern-summer-2027-2026-10-30",
@@ -5914,7 +5822,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-30",
     "age_days": 0,
     "tech_keywords": [
@@ -5940,7 +5848,7 @@
     "compensation_note": "$40/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $40/hr.",
     "date_added": "2026-10-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "neuralink-software-engineer-intern-infrastructure-summer-2026-2026-06-20",
@@ -5954,7 +5862,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-20",
     "age_days": 0,
     "tech_keywords": [
@@ -5988,7 +5896,7 @@
     "compensation_note": "$35/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $35/hr.",
     "date_added": "2026-06-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "neuralink-machine-learning-engineer-intern-summer-2026-2026-06-19",
@@ -6002,7 +5910,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-19",
     "age_days": 0,
     "tech_keywords": [],
@@ -6028,7 +5936,7 @@
     "compensation_note": "$35/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $35/hr.",
     "date_added": "2026-06-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "neuralink-software-engineer-intern-internal-apps-summer-2026-2026-06-12",
@@ -6042,7 +5950,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-12",
     "age_days": 0,
     "tech_keywords": [
@@ -6072,7 +5980,7 @@
     "compensation_note": "$35/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $35/hr.",
     "date_added": "2026-06-12",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "new-york-iso-energy-market-research-and-engineering-intern-summer-2026-2026-12-16",
@@ -6086,7 +5994,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-16",
     "age_days": 0,
     "tech_keywords": [
@@ -6115,7 +6023,47 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
+  },
+  {
+    "id": "nex-software-engineer-intern-sports-fitness-game-development-summer-2027-2026-12-18",
+    "company": "Nex",
+    "role": "Software Engineer Intern - Sports & Fitness - Game Development",
+    "category": "Software Engineering",
+    "location": "San Jose, CA",
+    "location_type": "Onsite",
+    "internship_term": "Summer 2027",
+    "application_url": "https://job-boards.greenhouse.io/nex/jobs/5421056008",
+    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+    "source_type": "Greenhouse",
+    "status": "Open",
+    "last_verified_date": "2026-12-18",
+    "discovered_date": "2026-12-18",
+    "age_days": 0,
+    "tech_keywords": [],
+    "ai_relevance": "Unclear",
+    "full_stack_relevance": "Unclear",
+    "student_level": "Undergraduate",
+    "freshman_sophomore_friendly": "Unclear",
+    "requires_us_citizenship": "Unclear",
+    "sponsorship_note": "Not explicitly stated on the official posting.",
+    "work_authorization_note": "Not explicitly stated on the official posting.",
+    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-18; title 'Software Engineer Intern - Sports & Fitness - Game Development' detected; apply flow detected; location 'San Jose, CA'.",
+    "fit_summary": "Software Engineering internship at Nex; auto-discovered and checked against the official posting.",
+    "risk_flags": [
+      "Auto-promoted (verification-gated)",
+      "Citizenship unclear",
+      "Sponsorship unclear",
+      "Compensation unclear"
+    ],
+    "compensation_min": null,
+    "compensation_max": null,
+    "compensation_currency": "Unclear",
+    "compensation_period": "Unclear",
+    "compensation_note": "Unclear",
+    "compensation_evidence": "No compensation information found on the official application page.",
+    "date_added": "2026-12-18",
+    "date_updated": "2026-12-18"
   },
   {
     "id": "notion-software-engineer-intern-summer-2027-summer-2027-2026-09-08",
@@ -6129,7 +6077,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-08",
     "age_days": 0,
     "tech_keywords": [
@@ -6158,7 +6106,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "oneethos-research-and-development-intern-fall-2026-2026-12-10",
@@ -6172,7 +6120,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-10",
     "age_days": 0,
     "tech_keywords": [
@@ -6205,7 +6153,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "opensesame-ai-product-builder-intern-n-a-2026-11-24",
@@ -6219,7 +6167,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-24",
     "age_days": 0,
     "tech_keywords": [
@@ -6246,7 +6194,7 @@
     "compensation_note": "$25/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25/hr.",
     "date_added": "2026-11-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "opusclip-ai-product-management-intern-fall-2026-2026-09-07",
@@ -6260,7 +6208,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-07",
     "age_days": 0,
     "tech_keywords": [
@@ -6289,7 +6237,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-07",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-palantir-intern-software-engineer-summer-2026-2026-09-05",
@@ -6303,7 +6251,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-05",
     "age_days": 0,
     "tech_keywords": [
@@ -6336,7 +6284,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-palantir-software-engineer-intern-forward-deployed-software-engineer-commercial-summer-2026-2026-09-05",
@@ -6350,7 +6298,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-05",
     "age_days": 0,
     "tech_keywords": [
@@ -6383,7 +6331,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-winter-2028-2026-09-03",
@@ -6397,7 +6345,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -6424,7 +6372,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-infrastructure-fall-2026-2026-08-03",
@@ -6438,7 +6386,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -6465,7 +6413,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-fall-2026-2026-08-03",
@@ -6479,7 +6427,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -6506,7 +6454,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-fall-2026-2026-08-03",
@@ -6520,7 +6468,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -6547,7 +6495,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-production-infrastructure-winter-2028-2026-07-29",
@@ -6561,7 +6509,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-29",
     "age_days": 0,
     "tech_keywords": [],
@@ -6588,7 +6536,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-privacy-and-civil-liberties-software-engineer-intern-winter-2027-2026-07-29",
@@ -6602,7 +6550,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-29",
     "age_days": 0,
     "tech_keywords": [],
@@ -6629,7 +6577,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-infrastructure-winter-2028-2026-07-27",
@@ -6643,7 +6591,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-27",
     "age_days": 0,
     "tech_keywords": [],
@@ -6670,7 +6618,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-production-infrastructure-winter-2028-2026-07-27",
@@ -6684,7 +6632,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-27",
     "age_days": 0,
     "tech_keywords": [],
@@ -6711,7 +6659,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-winter-2028-2026-07-26",
@@ -6725,7 +6673,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -6752,7 +6700,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-infrastructure-winter-2028-2026-07-26",
@@ -6766,7 +6714,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -6793,7 +6741,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-production-infrastructure-winter-2028-2026-07-26",
@@ -6807,7 +6755,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -6834,7 +6782,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-winter-2028-2026-07-25",
@@ -6848,7 +6796,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-25",
     "age_days": 0,
     "tech_keywords": [],
@@ -6875,7 +6823,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-25",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-defense-tech-winter-2028-2026-07-23",
@@ -6889,7 +6837,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-23",
     "age_days": 0,
     "tech_keywords": [],
@@ -6916,7 +6864,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-winter-2028-2026-07-23",
@@ -6930,7 +6878,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-23",
     "age_days": 0,
     "tech_keywords": [],
@@ -6957,7 +6905,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-winter-2028-2026-07-22",
@@ -6971,7 +6919,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-22",
     "age_days": 0,
     "tech_keywords": [],
@@ -6998,7 +6946,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-us-government-winter-2028-2026-07-21",
@@ -7012,7 +6960,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-21",
     "age_days": 0,
     "tech_keywords": [],
@@ -7039,7 +6987,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-21",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-commercial-winter-2027-2026-07-20",
@@ -7053,7 +7001,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-20",
     "age_days": 0,
     "tech_keywords": [],
@@ -7080,7 +7028,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-commercial-winter-2027-2026-07-19",
@@ -7094,7 +7042,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-19",
     "age_days": 0,
     "tech_keywords": [],
@@ -7121,7 +7069,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-intel-winter-2027-2026-07-17",
@@ -7135,7 +7083,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-17",
     "age_days": 0,
     "tech_keywords": [],
@@ -7162,7 +7110,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-year-at-palantir-intern-forward-deployed-software-engineer-summer-2026-2026-07-10",
@@ -7176,7 +7124,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-10",
     "age_days": 0,
     "tech_keywords": [
@@ -7209,7 +7157,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-year-at-palantir-intern-forward-deployed-software-engineer-commercial-summer-2026-2026-07-09",
@@ -7223,7 +7171,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-09",
     "age_days": 0,
     "tech_keywords": [
@@ -7256,7 +7204,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-year-at-palantir-intern-forward-deployed-software-engineer-summer-2026-2026-07-06",
@@ -7270,7 +7218,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-06",
     "age_days": 0,
     "tech_keywords": [
@@ -7303,7 +7251,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-winter-2027-2026-07-03",
@@ -7317,7 +7265,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -7344,7 +7292,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-winter-2027-2026-06-30",
@@ -7358,7 +7306,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-30",
     "age_days": 0,
     "tech_keywords": [],
@@ -7385,7 +7333,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-internship-us-government-winter-2027-2026-06-28",
@@ -7399,7 +7347,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-28",
     "age_days": 0,
     "tech_keywords": [],
@@ -7426,7 +7374,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-fall-2026-2026-06-26",
@@ -7440,7 +7388,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -7465,7 +7413,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-forward-deployed-software-engineer-intern-commercial-fall-2026-2026-08-04",
@@ -7479,7 +7427,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-04",
     "age_days": 0,
     "tech_keywords": [],
@@ -7506,7 +7454,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "palantir-software-engineer-intern-defense-tech-winter-2028-2026-07-26",
@@ -7520,7 +7468,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-26",
     "age_days": 0,
     "tech_keywords": [],
@@ -7547,7 +7495,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "parallel-systems-software-engineer-intern-multiple-teams-n-a-2026-12-04",
@@ -7561,7 +7509,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-04",
     "age_days": 0,
     "tech_keywords": [
@@ -7593,7 +7541,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "pdt-partners-software-engineer-intern-summer-2027-2026-07-30",
@@ -7607,7 +7555,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-30",
     "age_days": 0,
     "tech_keywords": [],
@@ -7633,7 +7581,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "perpay-software-engineering-intern-summer-2026-2026-09-11",
@@ -7647,7 +7595,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-11",
     "age_days": 0,
     "tech_keywords": [
@@ -7682,7 +7630,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-11",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "perplexity-ai-intern-search-machine-learning-engineer-summer-2026-2026-08-05",
@@ -7696,7 +7644,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-05",
     "age_days": 0,
     "tech_keywords": [
@@ -7725,7 +7673,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "phoebe-software-engineer-intern-fall-2026-2026-09-20",
@@ -7739,7 +7687,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-20",
     "age_days": 0,
     "tech_keywords": [
@@ -7768,7 +7716,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "phonely-software-engineer-intern-multiple-teams-fall-2026-2026-08-22",
@@ -7782,7 +7730,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-22",
     "age_days": 0,
     "tech_keywords": [
@@ -7811,7 +7759,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-22",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "phonic-machine-learning-research-intern-fall-2026-2026-08-24",
@@ -7825,7 +7773,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-24",
     "age_days": 0,
     "tech_keywords": [
@@ -7854,7 +7802,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "physicsx-data-science-intern-summer-2027-2026-12-06",
@@ -7868,7 +7816,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-06",
     "age_days": 0,
     "tech_keywords": [
@@ -7899,7 +7847,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "physicsx-data-science-intern-summer-2027-2026-12-08",
@@ -7913,7 +7861,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-08",
     "age_days": 0,
     "tech_keywords": [
@@ -7944,7 +7892,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "point72-software-engineer-intern-summer-2027-2026-11-10",
@@ -7958,7 +7906,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-10",
     "age_days": 0,
     "tech_keywords": [
@@ -7988,7 +7936,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "protagonist-software-engineer-intern-n-a-2026-12-17",
@@ -8002,7 +7950,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-17",
     "age_days": 0,
     "tech_keywords": [],
@@ -8029,7 +7977,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "pure-storage-software-engineer-intern-summer-2027-2026-11-05",
@@ -8043,7 +7991,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-05",
     "age_days": 0,
     "tech_keywords": [
@@ -8071,7 +8019,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "pylon-software-engineer-intern-summer-2027-2026-08-19",
@@ -8085,7 +8033,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-19",
     "age_days": 0,
     "tech_keywords": [
@@ -8114,7 +8062,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "quadrillion-software-engineering-intern-summer-2027-2026-08-28",
@@ -8128,7 +8076,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-28",
     "age_days": 0,
     "tech_keywords": [
@@ -8157,7 +8105,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "quantco-software-engineer-intern-summer-2026-2026-08-02",
@@ -8171,7 +8119,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-02",
     "age_days": 0,
     "tech_keywords": [],
@@ -8196,7 +8144,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "quantinuum-layout-automation-engineering-intern-winter-2026-2026-09-16",
@@ -8210,7 +8158,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-16",
     "age_days": 0,
     "tech_keywords": [],
@@ -8234,52 +8182,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-16",
-    "date_updated": "2026-12-17"
-  },
-  {
-    "id": "quantiq-software-developer-intern-summer-2027-2026-12-09",
-    "company": "Quantiq",
-    "role": "Software Developer Intern",
-    "category": "Software Engineering",
-    "location": "Austin, TX",
-    "location_type": "Onsite",
-    "internship_term": "Summer 2027",
-    "application_url": "https://job-boards.greenhouse.io/quantiq/jobs/4287936009",
-    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
-    "source_type": "Greenhouse",
-    "status": "Open",
-    "last_verified_date": "2026-12-17",
-    "discovered_date": "2026-12-09",
-    "age_days": 0,
-    "tech_keywords": [
-      "Python",
-      "C++",
-      "Go"
-    ],
-    "ai_relevance": "Unclear",
-    "full_stack_relevance": "Unclear",
-    "student_level": "Unclear",
-    "freshman_sophomore_friendly": "Unclear",
-    "requires_us_citizenship": "Unclear",
-    "sponsorship_note": "Not explicitly stated on the official posting.",
-    "work_authorization_note": "Not explicitly stated on the official posting.",
-    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-09; title 'Software Developer Intern' detected; apply flow detected; location 'Austin, TX'.",
-    "fit_summary": "Software Engineering internship at Quantiq; auto-discovered and checked against the official posting.",
-    "risk_flags": [
-      "Auto-promoted (verification-gated)",
-      "Citizenship unclear",
-      "Sponsorship unclear",
-      "Student level unclear",
-      "Compensation unclear"
-    ],
-    "compensation_min": null,
-    "compensation_max": null,
-    "compensation_currency": "Unclear",
-    "compensation_period": "Unclear",
-    "compensation_note": "Unclear",
-    "compensation_evidence": "No compensation information found on the official application page.",
-    "date_added": "2026-12-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "qube-research-technologies-software-engineering-intern-quantitative-development-summer-2027-2026-12-09",
@@ -8293,7 +8196,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-09",
     "age_days": 0,
     "tech_keywords": [],
@@ -8318,7 +8221,46 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
+  },
+  {
+    "id": "qube-research-technologies-hr-technology-intern-winter-2027-2026-12-18",
+    "company": "Qube Research & Technologies",
+    "role": "HR Technology Intern",
+    "category": "Software Engineering",
+    "location": "London, UK",
+    "location_type": "Onsite",
+    "internship_term": "Winter 2027",
+    "application_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926642002",
+    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+    "source_type": "Greenhouse",
+    "status": "Open",
+    "last_verified_date": "2026-12-18",
+    "discovered_date": "2026-12-18",
+    "age_days": 0,
+    "tech_keywords": [],
+    "ai_relevance": "Unclear",
+    "full_stack_relevance": "Unclear",
+    "student_level": "Unclear",
+    "freshman_sophomore_friendly": "Unclear",
+    "requires_us_citizenship": "No",
+    "sponsorship_note": "Posting appears to mention visa sponsorship / openness to work-authorized candidates (verify wording).",
+    "work_authorization_note": "Posting appears to indicate sponsorship or openness to work-authorized candidates (verify wording).",
+    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-18; title 'HR Technology Intern' detected; apply flow detected; location 'London, UK'. Note: page text mentions sponsorship / work-authorization openness.",
+    "fit_summary": "Software Engineering internship at Qube Research & Technologies; auto-discovered and checked against the official posting.",
+    "risk_flags": [
+      "Auto-promoted (verification-gated)",
+      "Student level unclear",
+      "Compensation unclear"
+    ],
+    "compensation_min": null,
+    "compensation_max": null,
+    "compensation_currency": "Unclear",
+    "compensation_period": "Unclear",
+    "compensation_note": "Unclear",
+    "compensation_evidence": "No compensation information found on the official application page.",
+    "date_added": "2026-12-18",
+    "date_updated": "2026-12-18"
   },
   {
     "id": "quera-computing-scientific-software-intern-scientific-software-and-compilation-winter-2026-2026-10-30",
@@ -8332,7 +8274,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-30",
     "age_days": 0,
     "tech_keywords": [
@@ -8362,7 +8304,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-30",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "revise-robotics-engineer-intern-summer-2026-2026-08-24",
@@ -8376,7 +8318,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-24",
     "age_days": 0,
     "tech_keywords": [
@@ -8405,7 +8347,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "roam-engineer-intern-fall-2026-2026-08-24",
@@ -8419,7 +8361,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-24",
     "age_days": 0,
     "tech_keywords": [
@@ -8448,7 +8390,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "robinhood-software-engineer-intern-android-summer-2027-summer-2027-2026-12-15",
@@ -8462,7 +8404,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-15",
     "age_days": 0,
     "tech_keywords": [
@@ -8488,7 +8430,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-15",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "roboforce-robotics-electrical-engineering-intern-fall-2026-2026-10-04",
@@ -8502,7 +8444,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-04",
     "age_days": 0,
     "tech_keywords": [
@@ -8531,7 +8473,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "rugged-robotics-electrical-engineer-intern-co-op-spring-2027-2026-11-08",
@@ -8545,7 +8487,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-08",
     "age_days": 0,
     "tech_keywords": [],
@@ -8572,7 +8514,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "rugged-robotics-robotics-software-intern-co-op-spring-2027-2026-11-08",
@@ -8586,7 +8528,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-08",
     "age_days": 0,
     "tech_keywords": [
@@ -8616,51 +8558,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-08",
-    "date_updated": "2026-12-17"
-  },
-  {
-    "id": "scale-ai-software-engineer-intern-summer-2027-summer-2027-2026-10-05",
-    "company": "Scale AI",
-    "role": "Software Engineer Intern - Summer 2027",
-    "category": "Software Engineering",
-    "location": "SF",
-    "location_type": "Onsite",
-    "internship_term": "Summer 2027",
-    "application_url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
-    "source_type": "Greenhouse",
-    "status": "Open",
-    "last_verified_date": "2026-12-17",
-    "discovered_date": "2026-10-05",
-    "age_days": 0,
-    "tech_keywords": [
-      "Python",
-      "TypeScript",
-      "React"
-    ],
-    "ai_relevance": "Medium",
-    "full_stack_relevance": "Medium",
-    "student_level": "Undergraduate",
-    "freshman_sophomore_friendly": "Unclear",
-    "requires_us_citizenship": "Unclear",
-    "sponsorship_note": "Not explicitly stated on the official posting.",
-    "work_authorization_note": "Not explicitly stated on the official posting.",
-    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-10-05; title 'Software Engineer Intern - Summer 2027' detected; apply flow detected; location 'SF'.",
-    "fit_summary": "Software Engineering internship at Scale AI; auto-discovered and checked against the official posting.",
-    "risk_flags": [
-      "Auto-promoted (verification-gated)",
-      "Citizenship unclear",
-      "Sponsorship unclear",
-      "Compensation unclear"
-    ],
-    "compensation_min": null,
-    "compensation_max": null,
-    "compensation_currency": "Unclear",
-    "compensation_period": "Unclear",
-    "compensation_note": "Unclear",
-    "compensation_evidence": "No compensation information found on the official application page.",
-    "date_added": "2026-10-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "scale-ai-machine-learning-research-intern-summer-2027-2026-11-20",
@@ -8674,7 +8572,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-20",
     "age_days": 0,
     "tech_keywords": [
@@ -8702,7 +8600,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-11-20",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "serval-software-engineer-intern-summer-2026-2026-08-04",
@@ -8716,7 +8614,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-04",
     "age_days": 0,
     "tech_keywords": [
@@ -8745,7 +8643,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "seven-research-algorithmic-developer-intern-fall-2026-2026-07-04",
@@ -8759,7 +8657,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-04",
     "age_days": 0,
     "tech_keywords": [
@@ -8787,7 +8685,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "seven-research-core-developer-intern-summer-2026-2026-07-02",
@@ -8801,7 +8699,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-02",
     "age_days": 0,
     "tech_keywords": [
@@ -8829,7 +8727,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "seven-research-deep-learning-researcher-intern-fall-2026-2026-07-02",
@@ -8843,7 +8741,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-07-02",
     "age_days": 0,
     "tech_keywords": [
@@ -8872,7 +8770,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-07-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "shyftlabs-ai-engineer-intern-fall-2026-2026-08-03",
@@ -8886,7 +8784,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-03",
     "age_days": 0,
     "tech_keywords": [],
@@ -8913,7 +8811,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-03",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "singlestore-software-engineer-intern-winter-2026-2026-10-13",
@@ -8927,7 +8825,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-13",
     "age_days": 0,
     "tech_keywords": [
@@ -8958,7 +8856,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-13",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "singlestore-software-engineer-intern-winter-2026-2026-10-27",
@@ -8972,7 +8870,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-27",
     "age_days": 0,
     "tech_keywords": [
@@ -9001,7 +8899,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "solopulse-systems-engineering-intern-summer-2026-2026-06-28",
@@ -9015,7 +8913,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-28",
     "age_days": 0,
     "tech_keywords": [],
@@ -9042,7 +8940,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "spaceium-electrical-engineer-intern-n-a-2026-12-16",
@@ -9056,7 +8954,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-16",
     "age_days": 0,
     "tech_keywords": [
@@ -9085,7 +8983,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "spacex-software-engineer-intern-co-op-spring-2027-2026-08-29",
@@ -9099,7 +8997,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-29",
     "age_days": 0,
     "tech_keywords": [
@@ -9127,7 +9025,7 @@
     "compensation_note": "$30.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $30.00/hr.",
     "date_added": "2026-08-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "spacex-software-engineering-intern-co-op-summer-2027-2026-08-28",
@@ -9141,7 +9039,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-28",
     "age_days": 0,
     "tech_keywords": [
@@ -9169,7 +9067,7 @@
     "compensation_note": "$30.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $30.00/hr.",
     "date_added": "2026-08-28",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "spacial-ai-software-engineer-intern-summer-2026-2026-08-26",
@@ -9183,7 +9081,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-26",
     "age_days": 0,
     "tech_keywords": [
@@ -9212,7 +9110,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-26",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "squarepoint-capital-intern-software-developer-summer-2026-summer-2026-2026-08-17",
@@ -9226,7 +9124,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-17",
     "age_days": 0,
     "tech_keywords": [
@@ -9258,7 +9156,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "stevens-capital-management-developer-internship-winter-2025-2026-06-10",
@@ -9272,7 +9170,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-10",
     "age_days": 0,
     "tech_keywords": [
@@ -9302,7 +9200,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "stevens-capital-management-developer-intern-winter-2025-2026-06-10",
@@ -9316,7 +9214,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-06-10",
     "age_days": 0,
     "tech_keywords": [
@@ -9346,7 +9244,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-06-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "syska-hennessy-group-software-developer-intern-innovation-summer-2026-2026-10-06",
@@ -9360,7 +9258,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-06",
     "age_days": 0,
     "tech_keywords": [
@@ -9392,7 +9290,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-10-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "tanium-software-engineer-intern-summer-2027-summer-2027-2026-10-09",
@@ -9406,7 +9304,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-09",
     "age_days": 0,
     "tech_keywords": [
@@ -9434,7 +9332,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "tenstorrent-ai-software-intern-n-a-2026-11-06",
@@ -9448,7 +9346,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-06",
     "age_days": 0,
     "tech_keywords": [
@@ -9479,7 +9377,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-11-06",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "tenstorrent-ai-software-intern-n-a-2026-11-08",
@@ -9493,7 +9391,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-08",
     "age_days": 0,
     "tech_keywords": [
@@ -9523,7 +9421,7 @@
     "compensation_note": "$50 - $70/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $50-$70/hr.",
     "date_added": "2026-11-08",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-nuclear-company-data-science-machine-learning-fellow-intern-summer-2027-2026-09-09",
@@ -9537,7 +9435,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-09",
     "age_days": 0,
     "tech_keywords": [
@@ -9564,7 +9462,7 @@
     "compensation_note": "$25.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00/hr.",
     "date_added": "2026-09-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-nuclear-company-ai-applied-research-intern-spring-2027-2026-09-09",
@@ -9578,7 +9476,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-09",
     "age_days": 0,
     "tech_keywords": [
@@ -9605,7 +9503,7 @@
     "compensation_note": "$25.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00/hr.",
     "date_added": "2026-09-09",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-nuclear-company-data-science-intern-summer-2027-2026-09-01",
@@ -9619,7 +9517,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-01",
     "age_days": 0,
     "tech_keywords": [
@@ -9646,7 +9544,7 @@
     "compensation_note": "$25.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00/hr.",
     "date_added": "2026-09-01",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-nuclear-company-ai-ml-engineer-intern-summer-2027-2026-08-29",
@@ -9660,7 +9558,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-29",
     "age_days": 0,
     "tech_keywords": [
@@ -9687,7 +9585,7 @@
     "compensation_note": "$25.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00/hr.",
     "date_added": "2026-08-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-nuclear-company-software-engineering-intern-product-platform-summer-2027-2026-08-29",
@@ -9701,7 +9599,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-29",
     "age_days": 0,
     "tech_keywords": [
@@ -9732,7 +9630,7 @@
     "compensation_note": "$25.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00/hr.",
     "date_added": "2026-08-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-nuclear-company-data-science-intern-spring-2027-2026-09-04",
@@ -9746,7 +9644,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-04",
     "age_days": 0,
     "tech_keywords": [
@@ -9773,7 +9671,7 @@
     "compensation_note": "$25.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $25.00/hr.",
     "date_added": "2026-09-04",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "the-voleon-group-software-engineer-intern-summer-2027-2026-09-21",
@@ -9787,7 +9685,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-21",
     "age_days": 0,
     "tech_keywords": [
@@ -9816,7 +9714,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-21",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "toyota-research-institute-human-centered-ai-research-intern-causal-reasoning-models-winter-2027-2026-09-19",
@@ -9830,7 +9728,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-19",
     "age_days": 0,
     "tech_keywords": [],
@@ -9854,7 +9752,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-19",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "twitch-undergrad-software-engineer-intern-n-a-2026-11-24",
@@ -9868,7 +9766,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-24",
     "age_days": 0,
     "tech_keywords": [],
@@ -9891,7 +9789,7 @@
     "compensation_note": "$42.5/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $42.5/hr.",
     "date_added": "2026-11-24",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "twitch-undergrad-software-engineering-intern-summer-2028-2026-11-27",
@@ -9905,7 +9803,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-11-27",
     "age_days": 0,
     "tech_keywords": [],
@@ -9928,7 +9826,7 @@
     "compensation_note": "$42.5/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $42.5/hr.",
     "date_added": "2026-11-27",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "two-six-technologies-systems-software-engineer-intern-n-a-2026-12-10",
@@ -9942,7 +9840,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-10",
     "age_days": 0,
     "tech_keywords": [
@@ -9968,7 +9866,50 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-12-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
+  },
+  {
+    "id": "two-six-technologies-research-intern-n-a-2026-12-18",
+    "company": "Two Six Technologies",
+    "role": "Research Intern",
+    "category": "Software Engineering",
+    "location": "Arlington County, Arlington, VA",
+    "location_type": "Onsite",
+    "internship_term": "N/A",
+    "application_url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236149004",
+    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+    "source_type": "Greenhouse",
+    "status": "Open",
+    "last_verified_date": "2026-12-18",
+    "discovered_date": "2026-12-18",
+    "age_days": 0,
+    "tech_keywords": [
+      "Java",
+      "Rust",
+      "C++",
+      "Kotlin"
+    ],
+    "ai_relevance": "Unclear",
+    "full_stack_relevance": "Unclear",
+    "student_level": "Undergraduate",
+    "freshman_sophomore_friendly": "Unclear",
+    "requires_us_citizenship": "Yes",
+    "sponsorship_note": "Posting indicates a U.S. citizenship / U.S.-person requirement.",
+    "work_authorization_note": "Posting indicates U.S. citizenship or U.S.-person status is required (verify exact wording on the official page).",
+    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-18; title 'Research Intern' detected; apply flow detected; location 'Arlington County, Arlington, VA'. Note: page text mentions U.S. citizenship requirement.",
+    "fit_summary": "Software Engineering internship at Two Six Technologies; auto-discovered and checked against the official posting.",
+    "risk_flags": [
+      "Auto-promoted (verification-gated)",
+      "Compensation unclear"
+    ],
+    "compensation_min": null,
+    "compensation_max": null,
+    "compensation_currency": "Unclear",
+    "compensation_period": "Unclear",
+    "compensation_note": "Unclear",
+    "compensation_evidence": "No compensation information found on the official application page.",
+    "date_added": "2026-12-18",
+    "date_updated": "2026-12-18"
   },
   {
     "id": "uncountable-full-stack-intern-summer-2026-2026-08-05",
@@ -9982,7 +9923,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-08-05",
     "age_days": 0,
     "tech_keywords": [
@@ -10011,7 +9952,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-08-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "usafacts-ai-software-engineer-intern-summer-2026-2026-12-05",
@@ -10025,7 +9966,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-05",
     "age_days": 0,
     "tech_keywords": [
@@ -10055,7 +9996,48 @@
     "compensation_note": "$38/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $38/hr.",
     "date_added": "2026-12-05",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
+  },
+  {
+    "id": "usafacts-ai-product-intern-summer-2026-2026-12-18",
+    "company": "USAFacts",
+    "role": "AI Product Intern",
+    "category": "AI/ML",
+    "location": "Bellevue, WA",
+    "location_type": "Onsite",
+    "internship_term": "Summer 2026",
+    "application_url": "https://job-boards.greenhouse.io/usafacts/jobs/4478239009",
+    "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+    "source_type": "Greenhouse",
+    "status": "Open",
+    "last_verified_date": "2026-12-18",
+    "discovered_date": "2026-12-18",
+    "age_days": 0,
+    "tech_keywords": [
+      "Python"
+    ],
+    "ai_relevance": "High",
+    "full_stack_relevance": "Unclear",
+    "student_level": "Undergraduate",
+    "freshman_sophomore_friendly": "Unclear",
+    "requires_us_citizenship": "Unclear",
+    "sponsorship_note": "Not explicitly stated on the official posting.",
+    "work_authorization_note": "Not explicitly stated on the official posting.",
+    "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-18; title 'AI Product Intern' detected; apply flow detected; location 'Bellevue, WA'.",
+    "fit_summary": "AI/ML internship at USAFacts; auto-discovered and checked against the official posting.",
+    "risk_flags": [
+      "Auto-promoted (verification-gated)",
+      "Citizenship unclear",
+      "Sponsorship unclear"
+    ],
+    "compensation_min": 33,
+    "compensation_max": 33,
+    "compensation_currency": "USD",
+    "compensation_period": "Hour",
+    "compensation_note": "$33/hr",
+    "compensation_evidence": "Official Greenhouse page explicitly lists pay of $33/hr.",
+    "date_added": "2026-12-18",
+    "date_updated": "2026-12-18"
   },
   {
     "id": "varda-space-flight-software-intern-summer-2027-2026-10-29",
@@ -10069,7 +10051,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-29",
     "age_days": 0,
     "tech_keywords": [
@@ -10094,7 +10076,7 @@
     "compensation_note": "$120/month",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $120/month.",
     "date_added": "2026-10-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "varda-space-avionics-engineering-intern-summer-2027-2026-10-29",
@@ -10108,7 +10090,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-29",
     "age_days": 0,
     "tech_keywords": [
@@ -10133,7 +10115,7 @@
     "compensation_note": "$120/month",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $120/month.",
     "date_added": "2026-10-29",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "veeam-software-policy-engineering-intern-summer-2027-2026-09-13",
@@ -10147,7 +10129,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-13",
     "age_days": 0,
     "tech_keywords": [
@@ -10174,7 +10156,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-09-13",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "veeam-software-machine-learning-intern-ai-summer-2027-2026-09-12",
@@ -10188,7 +10170,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-12",
     "age_days": 0,
     "tech_keywords": [
@@ -10218,7 +10200,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-09-12",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "verkada-mobile-software-engineer-intern-winter-2027-2026-09-23",
@@ -10232,7 +10214,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-23",
     "age_days": 0,
     "tech_keywords": [
@@ -10260,7 +10242,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-09-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "verkada-security-software-engineer-intern-winter-2027-2026-09-23",
@@ -10274,7 +10256,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-23",
     "age_days": 0,
     "tech_keywords": [
@@ -10305,7 +10287,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-09-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "verkada-backend-software-engineer-intern-winter-2027-2026-09-23",
@@ -10319,7 +10301,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-23",
     "age_days": 0,
     "tech_keywords": [
@@ -10350,7 +10332,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-09-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "verkada-frontend-software-engineer-intern-winter-2027-2026-09-23",
@@ -10364,7 +10346,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-23",
     "age_days": 0,
     "tech_keywords": [
@@ -10393,7 +10375,7 @@
     "compensation_note": "Stipend (amount not parsed)",
     "compensation_evidence": "Official Greenhouse page mentions a stipend; verify the amount.",
     "date_added": "2026-09-23",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "voyager-technologies-software-engineer-intern-summer-2027-2026-12-17",
@@ -10407,7 +10389,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-12-17",
     "age_days": 0,
     "tech_keywords": [],
@@ -10430,7 +10412,7 @@
     "compensation_note": "$23.50 - $30.00/hr",
     "compensation_evidence": "Official Greenhouse page explicitly lists pay of $23.50-$30.00/hr.",
     "date_added": "2026-12-17",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "workshop-software-engineer-intern-summer-2027-2026-10-13",
@@ -10444,7 +10426,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-10-13",
     "age_days": 0,
     "tech_keywords": [],
@@ -10469,7 +10451,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-10-13",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "xantium-quantitative-developer-intern-summer-2027-2026-09-10",
@@ -10483,7 +10465,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Greenhouse",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-10",
     "age_days": 0,
     "tech_keywords": [
@@ -10513,7 +10495,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-10",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "xcimer-energy-computational-and-software-engineering-intern-summer-2027-2026-09-16",
@@ -10527,7 +10509,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Lever",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-16",
     "age_days": 0,
     "tech_keywords": [],
@@ -10553,7 +10535,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-16",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "yotta-labs-research-engineer-intern-ai-systems-fall-2026-2026-09-02",
@@ -10567,7 +10549,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-02",
     "age_days": 0,
     "tech_keywords": [
@@ -10596,7 +10578,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-02",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "zip-software-engineer-intern-winter-2027-winter-2027-2026-09-21",
@@ -10610,7 +10592,7 @@
     "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
     "source_type": "Ashby",
     "status": "Open",
-    "last_verified_date": "2026-12-17",
+    "last_verified_date": "2026-12-18",
     "discovered_date": "2026-09-21",
     "age_days": 0,
     "tech_keywords": [
@@ -10639,7 +10621,7 @@
     "compensation_note": "Unclear",
     "compensation_evidence": "No compensation information found on the official application page.",
     "date_added": "2026-09-21",
-    "date_updated": "2026-12-17"
+    "date_updated": "2026-12-18"
   },
   {
     "id": "point72-quantitative-developer-intern-summer-2027-2026-11-16",
