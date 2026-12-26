@@ -24927,5 +24927,63 @@
     "previous_last_verified_date": "2026-12-24",
     "reverify_status": "remove",
     "reverify_http_status": 200
+  },
+  {
+    "removed_at": "2026-12-26",
+    "removal_reason": "ATS reports the posting is gone",
+    "removal_evidence": "official page returned HTTP 200 but Greenhouse redirected the job link to a page without the job (https://job-boards.greenhouse.io/lilasciences?error=true)",
+    "previous_entry": {
+      "id": "lila-sciences-applied-ai-platform-engineer-co-op-n-a-2026-12-21",
+      "company": "Lila Sciences",
+      "role": "Applied AI Platform Engineer Co-op",
+      "category": "AI/ML",
+      "location": "SF",
+      "location_type": "Onsite",
+      "internship_term": "N/A",
+      "application_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
+      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+      "source_type": "Greenhouse",
+      "status": "Open",
+      "last_verified_date": "2026-12-25",
+      "discovered_date": "2026-12-21",
+      "age_days": 0,
+      "tech_keywords": [
+        "Python",
+        "TypeScript",
+        "SQL",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "GCP",
+        "GraphQL"
+      ],
+      "ai_relevance": "High",
+      "full_stack_relevance": "Unclear",
+      "student_level": "Undergraduate",
+      "freshman_sophomore_friendly": "Unclear",
+      "requires_us_citizenship": "Unclear",
+      "sponsorship_note": "Not explicitly stated on the official posting.",
+      "work_authorization_note": "Not explicitly stated on the official posting.",
+      "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-21; title 'Applied AI Platform Engineer Co-op' detected; apply flow detected; location 'SF'.",
+      "fit_summary": "AI/ML internship at Lila Sciences; auto-discovered and checked against the official posting.",
+      "risk_flags": [
+        "Auto-promoted (verification-gated)",
+        "Citizenship unclear",
+        "Sponsorship unclear",
+        "Compensation unclear"
+      ],
+      "compensation_min": null,
+      "compensation_max": null,
+      "compensation_currency": "Unclear",
+      "compensation_period": "Unclear",
+      "compensation_note": "Unclear",
+      "compensation_evidence": "No compensation information found on the official application page.",
+      "date_added": "2026-12-21",
+      "date_updated": "2026-12-25"
+    },
+    "previous_application_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
+    "previous_last_verified_date": "2026-12-25",
+    "reverify_status": "remove",
+    "reverify_http_status": 200
   }
 ]
