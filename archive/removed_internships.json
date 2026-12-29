@@ -24985,5 +24985,54 @@
     "previous_last_verified_date": "2026-12-25",
     "reverify_status": "remove",
     "reverify_http_status": 200
+  },
+  {
+    "removed_at": "2026-12-29",
+    "removal_reason": "ATS reports the posting is gone",
+    "removal_evidence": "official page returned HTTP 200 but Greenhouse redirected the job link to a page without the job (https://job-boards.greenhouse.io/twosixtechnologies?error=true)",
+    "previous_entry": {
+      "id": "two-six-technologies-systems-software-engineer-intern-n-a-2026-12-10",
+      "company": "Two Six Technologies",
+      "role": "Systems Software Engineer Intern",
+      "category": "Software Engineering",
+      "location": "Arlington County, Arlington, VA",
+      "location_type": "Onsite",
+      "internship_term": "N/A",
+      "application_url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
+      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+      "source_type": "Greenhouse",
+      "status": "Open",
+      "last_verified_date": "2026-12-27",
+      "discovered_date": "2026-12-10",
+      "age_days": 0,
+      "tech_keywords": [
+        "Python"
+      ],
+      "ai_relevance": "Unclear",
+      "full_stack_relevance": "Unclear",
+      "student_level": "Undergraduate",
+      "freshman_sophomore_friendly": "Unclear",
+      "requires_us_citizenship": "Yes",
+      "sponsorship_note": "Posting indicates a U.S. citizenship / U.S.-person requirement.",
+      "work_authorization_note": "Posting indicates U.S. citizenship or U.S.-person status is required (verify exact wording on the official page).",
+      "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-12-10; title 'Systems Software Engineer Intern' detected; apply flow detected; location 'Arlington County, Arlington, VA'. Note: page text mentions U.S. citizenship requirement.",
+      "fit_summary": "Software Engineering internship at Two Six Technologies; auto-discovered and checked against the official posting.",
+      "risk_flags": [
+        "Auto-promoted (verification-gated)",
+        "Compensation unclear"
+      ],
+      "compensation_min": null,
+      "compensation_max": null,
+      "compensation_currency": "Unclear",
+      "compensation_period": "Unclear",
+      "compensation_note": "Unclear",
+      "compensation_evidence": "No compensation information found on the official application page.",
+      "date_added": "2026-12-10",
+      "date_updated": "2026-12-27"
+    },
+    "previous_application_url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
+    "previous_last_verified_date": "2026-12-27",
+    "reverify_status": "remove",
+    "reverify_http_status": 200
   }
 ]
