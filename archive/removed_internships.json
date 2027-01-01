@@ -25136,5 +25136,59 @@
     "previous_last_verified_date": "2026-12-29",
     "reverify_status": "remove",
     "reverify_http_status": 200
+  },
+  {
+    "removed_at": "2027-01-01",
+    "removal_reason": "ATS reports the posting is gone",
+    "removal_evidence": "official page returned HTTP 200 but Greenhouse redirected the job link to a page without the job (https://www.faire.com/careers/openings)",
+    "previous_entry": {
+      "id": "faire-applied-ai-ml-scientist-intern-winter-2027-2026-11-09",
+      "company": "Faire",
+      "role": "Applied AI/ML Scientist Intern",
+      "category": "AI/ML",
+      "location": "SF",
+      "location_type": "Onsite",
+      "internship_term": "Winter 2027",
+      "application_url": "https://boards.greenhouse.io/faire/jobs/8870975002",
+      "source_url": "https://github.com/SimplifyJobs/Summer2026-Internships",
+      "source_type": "Greenhouse",
+      "status": "Open",
+      "last_verified_date": "2026-12-06",
+      "discovered_date": "2026-11-09",
+      "age_days": 0,
+      "tech_keywords": [
+        "Python",
+        "Go",
+        "SQL",
+        "PyTorch"
+      ],
+      "ai_relevance": "High",
+      "full_stack_relevance": "Unclear",
+      "student_level": "Undergraduate",
+      "freshman_sophomore_friendly": "Unclear",
+      "requires_us_citizenship": "Unclear",
+      "sponsorship_note": "Not explicitly stated on the official posting.",
+      "work_authorization_note": "Not explicitly stated on the official posting.",
+      "evidence_notes": "Auto-verified: official Greenhouse page returned HTTP 200 on 2026-11-09; title 'Applied AI/ML Scientist Intern' detected; apply flow detected; location 'SF'.",
+      "fit_summary": "AI/ML internship at Faire; auto-discovered and checked against the official posting.",
+      "risk_flags": [
+        "Auto-promoted (verification-gated)",
+        "Citizenship unclear",
+        "Sponsorship unclear",
+        "Compensation unclear"
+      ],
+      "compensation_min": null,
+      "compensation_max": null,
+      "compensation_currency": "Unclear",
+      "compensation_period": "Unclear",
+      "compensation_note": "Unclear",
+      "compensation_evidence": "No compensation information found on the official application page.",
+      "date_added": "2026-11-09",
+      "date_updated": "2026-12-06"
+    },
+    "previous_application_url": "https://boards.greenhouse.io/faire/jobs/8870975002",
+    "previous_last_verified_date": "2026-12-06",
+    "reverify_status": "remove",
+    "reverify_http_status": 200
   }
 ]
